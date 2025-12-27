@@ -4,8 +4,10 @@ import { RouterProvider } from 'react-router'
 import Home from './pages/Home';
 import About from './pages/About';
 import Contact from './pages/Contact';
+import Services from './pages/Services';
 import AppLayout from './layout/AppLayout';
-
+import Careers from './pages/Careers'; 
+import './index.css';
 export default function App() {
   const routes = createBrowserRouter([
     {
@@ -21,8 +23,16 @@ export default function App() {
           element: <About />,
         },
         {
+          path: '/services',
+          element: <Services />,
+        },
+        {
           path: '/contact',
           element: <Contact />,
+        },
+        {
+          path: '/careers',
+          element: <Careers />,
         },
       ],
     },

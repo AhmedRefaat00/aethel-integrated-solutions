@@ -1,7 +1,13 @@
 import React from 'react'
-
+import Slider from '../components/slider/Slider'
+import AboutusSection from '../components/AboutusSection'
 export default function Home() {
   return (
-    <div>Home</div>
+
+    <div >
+      <Slider />
+      {/* <AboutusSection /> */}
+
+    </div>
   )
 }

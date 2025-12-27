@@ -1,9 +1,9 @@
 import React from 'react'
 import { Link, Outlet } from 'react-router'
-import Navbar from '../components/Navbar'
+import Navbar from '../components/navbar/Navbar'
 export default function AppLayout() {
     return (
-        <div>
+        <div className='container-fluid w-full'>
             <Navbar />
 
             <Outlet />
